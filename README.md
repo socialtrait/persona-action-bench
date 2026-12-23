@@ -21,7 +21,7 @@ For a local OpenAI-compatible server, set `API_BASE` to its URL including
 Set `MODEL` to a chat model your endpoint serves.
 
 ```sh
-export MODEL='openai/gpt-4o-mini'
+export MODEL='openai/gpt-6-luna'
 uv run persona-data --limit 2
 uv run persona-bench --models "$MODEL" --concurrency 2
 ```
