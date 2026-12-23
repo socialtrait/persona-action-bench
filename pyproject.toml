@@ -1,0 +1,19 @@
+[project]
+name = "persona-action-bench"
+version = "0.1.0"
+description = "Extract grounded persona decisions and evaluate forced-choice action predictions"
+requires-python = ">=3.11"
+dependencies = ["openai>=1.3", "httpx>=0.27", "pydantic>=2", "fast-rlm==0.4.0"]
+
+[project.scripts]
+persona-bench = "persona_bench.counterfactual:main"
+persona-book = "persona_bench.trajectory:main"
+persona-posts = "persona_bench.dilemmas:main"
+persona-data = "persona_bench.release:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["persona_bench"]
